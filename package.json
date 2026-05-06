@@ -1,0 +1,21 @@
+{
+  "name": "karahan-ticaret",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Karahan Ticaret hirdavat e-ticaret platformu",
+  "scripts": {
+    "assets": "node tools/generate-assets.mjs",
+    "install:backend": "cd backend && npm install",
+    "dev": "cd backend && npm run dev",
+    "start": "cd backend && npm start",
+    "seed": "cd backend && npm run db:seed"
+  },
+  "keywords": [
+    "ecommerce",
+    "hardware",
+    "express",
+    "mysql"
+  ],
+  "author": "Karahan Ticaret",
+  "license": "MIT"
+}
